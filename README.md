@@ -111,31 +111,31 @@ All screenshots related to project development, API testing, authentication and 
 
 ### 1. User Registration
 
-![User Registration](/screenshots/ss1.png)
+![User Registration](screenshots/ss1.png)
 
 ### 2. User Login and JWT Generation
 
-![User Login](/screenshots/ss2.png)
+![User Login](screenshots/ss2.png)
 
 ### 3. Notes Creation API
 
-![Create Note](/screenshots/ss3.png)
+![Create Note](screenshots/ss3.png)
 
 ### 4. Fetch Notes API
 
-![Fetch Notes](/screenshots/ss4.png)
+![Fetch Notes](screenshots/ss4.png)
 
 ### 5. Socket.IO Connection
 
-![Socket Connection](/screenshots/ss5.png)
+![Socket Connection](screenshots/ss5.png)
 
 ### 6. Real-Time Chat Event
 
-![Chat Message](/screenshots/ss6.png)
+![Chat Message](screenshots/ss6.png)
 
 ### 7. Server Terminal Output
 
-![Server Terminal](/screenshots/ss7.png)
+![Server Terminal](screenshots/ss7.png)
 
 ## 🎯 Learning Outcomes
 
